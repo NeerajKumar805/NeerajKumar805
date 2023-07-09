@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **Sping Framework**
 
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/neeraj-kumar-a707301a9/](https://www.linkedin.com/in/neeraj-kumar-a707301a9/)
+- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/neeraj-kumar-a707301a9/](https://www.linkedin.com/in/neerajkumar805/)
 
 - 💬 Ask me about **Core Java, Servlet, Jsp, Html, Css, Js, Bootstrap, Spring Core**
 
