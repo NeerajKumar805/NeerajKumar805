@@ -1,48 +1,99 @@
-<img src="./kolkata.png" width="100%" alt="Neeraj Kumar · Java Backend Developer · Kolkata, India">
+<a href="https://neerajsde.com/"><img src="./neeraj.svg" width="100%" alt="Neeraj Kumar | Java Backend Developer | Kolkata, India"></a>
+
 <p align="center">
-  <a href="https://neerajsde.com/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-78E7C5?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=16172B"></a>
-  <a href="https://www.linkedin.com/in/neerajkumar805/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4169AC?style=for-the-badge"></a>
-  <a href="mailto:neerajkumarroy805@gmail.com"><img alt="Email Neeraj" src="https://img.shields.io/badge/Email-FFA883?style=for-the-badge&amp;logo=gmail&amp;logoColor=16172B"></a>
-  <a href="https://leetcode.com/NeerajKumar805/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-CBB3FF?style=for-the-badge&amp;logo=leetcode&amp;logoColor=16172B"></a>
+<a href="https://neerajsde.com/"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/neerajkumar805/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
+<a href="mailto:neerajkumarroy805@gmail.com"><strong>Email me</strong></a> &nbsp; / &nbsp;
+<a href="https://leetcode.com/NeerajKumar805/"><strong>LeetCode</strong></a>
 </p>
-<img align="right" width="43%" src="./queries.svg" alt="Hibernate N+1 example showing 21 queries reduced to one with a join fetch">
-Hey, I'm Neeraj 👋
-I build Java and Spring Boot services in Kolkata, India. Most days I’m working on software that connects hospitals, clinics and labs.
-🧪 I've built 50+ APIs for lab teams, from ordering tests to generating reports.
-🌱 After work, I experiment with Spring AI and local models through Ollama.
-☕ My idea of a good afternoon? Finding out why one API call made 21 trips to the database.
-<br clear="both">
-My toolbox
+
+I’m Neeraj, a software developer in Kolkata. I’ve spent about three years building **Java applications** for healthcare, university exams and HR teams.
+
+## 01 &nbsp; Production work
+
+<img src="./work.svg" width="100%" alt="50+ laboratory APIs, 30+ lab data entities, 5,000+ exam candidates and 1,000+ OMR records">
+
+**Healthcare** · I build Spring Boot services that keep patient records in sync across hospitals, clinics and labs. My work covers branch access, sample tracking and diagnostic reports with QR codes.
+
+**Examinations** · I used Java multithreading to process more than 1,000 answer sheets and worked on the path from registration to published results.
+
+**Performance** · I traced slow API calls to repeated Hibernate queries. Fixing the N+1 problem, tuning SQL and adding PostgreSQL indexes improved API performance by 30%.
+
+## 02 &nbsp; Selected projects
+
 <p align="center">
-  <img width="78%" src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,gradle,idea&amp;theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Maven, Gradle, IntelliJ IDEA"><br>
-  <img width="78%" src="https://skillicons.dev/icons?i=js,react,angular,git,docker,aws,jenkins,postman&amp;theme=dark" alt="JavaScript, React, Angular, Git, Docker, AWS, Jenkins, Postman">
+<a href="https://github.com/NeerajKumar805/deepthink-pro"><img width="49%" src="./deepthink.svg" alt="DeepThink Pro | Generate websites with Spring Boot, Ollama and Qwen"></a>
+<a href="https://github.com/NeerajKumar805/smart-ai-suite"><img width="49%" src="./suite.svg" alt="Smart AI Suite | Explore documents and images with Spring AI, Gemini and React"></a>
 </p>
-What I build after work
-<table>
-<tr>
-<td width="50%" valign="top">
-DeepThink Pro
-Pick a template, describe a website and download the result. I built this to see what a model running on my own machine could do.
-`Spring Boot` `Ollama` `Qwen`
-</td>
-<td width="50%" valign="top">
-Smart AI Suite
-Upload a document or image and ask questions about it. I wired the React interface to Gemini through Spring AI.
-`Java` `Spring AI` `React`
-</td>
-</tr>
-</table>
-I've also built sites for crochet bouquets and industrial packaging. Those two projects made for a pretty unusual portfolio.
-GitHub activity
+
+[**DeepThink Pro**](https://github.com/NeerajKumar805/deepthink-pro) runs a model locally. Pick a template, describe a site, then preview and download it.
+
+[**Smart AI Suite**](https://github.com/NeerajKumar805/smart-ai-suite) connects a React workspace to Gemini through Spring AI. Upload a document or image and ask questions about it.
+
+**On the web** &nbsp; [Craft Floret](https://craftfloret.in/) · [Kamsid India](https://www.kamsidindia.com/) · [The Tech Builders](https://thetechbuilders.in/)
+
+## 03 &nbsp; Tools and technologies
+
 <p align="center">
-  <a href="https://github.com/NeerajKumar805?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NeerajKumar805&amp;theme=tokyonight" alt="GitHub statistics"></a>
-  <a href="https://github.com/NeerajKumar805?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NeerajKumar805&amp;theme=tokyonight" alt="Languages by repository"></a><br>
-  <img width="80%" src="https://streak-stats.demolab.com/?user=NeerajKumar805&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak">
+<img width="85%" src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,gradle,idea,git,github&amp;theme=dark" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Maven, Gradle, IntelliJ IDEA, Git, GitHub"><br>
+<img width="85%" src="https://skillicons.dev/icons?i=js,ts,angular,react,nodejs,aws,docker,jenkins,linux,postman&amp;theme=dark" alt="JavaScript, TypeScript, Angular, React, Node.js, AWS, Docker, Jenkins, Linux, Postman">
 </p>
+
+| Area | My main stack |
+| :--- | :--- |
+| Backend | Java 8, 11, 17, 21 · Spring Boot · Spring MVC · Spring Data JPA · Hibernate |
+| API design | REST · Microservices · Spring Security · JWT · OAuth 2.0 · RBAC |
+| Databases | PostgreSQL · MySQL · Oracle · SQL · PL/SQL |
+| Frontend | AngularJS · Angular · React · JavaScript · TypeScript · HTML5 · CSS3 |
+| AI | Spring AI · Ollama · Gemini · Qwen · Llama · DeepSeek · RAG |
+| Testing | JUnit 5 · Mockito · Integration testing · Postman · Swagger · OpenAPI |
+| Delivery | Git · GitHub · Docker · Jenkins · AWS EC2, S3 and RDS · Maven · Gradle |
+
+<img src="./delivery.svg" width="100%" alt="Delivery workflow from commit through build, tests and packaging to deployment">
+
 <details>
-<summary><strong>More places I code</strong></summary>
-HackerRank · GeeksforGeeks · CodeChef · Codeforces · Stack Overflow
+<summary><strong>More languages, frameworks and tools I’ve worked with</strong></summary>
+
+* **Java foundations** · Collections, streams, multithreading, J2EE, Servlets, JSP, JDBC, Spring Core, WebClient, JBoss
+* **Architecture and data** · Multi-tenant systems, service-oriented architecture, design patterns, schema design, query tuning, indexing, MongoDB, H2
+* **Web** · Node.js, PHP, Bootstrap, Tailwind CSS, Vite, jQuery, AJAX, JSON
+* **Integrations** · Firebase Cloud Messaging, iText 7, ZXing, MinIO, AWS EventBridge
+* **Other languages and libraries** · C, C++, Kotlin, Python, pandas
+* **Development** · IntelliJ IDEA, Jira, Agile, code review
+
 </details>
----
-<p align="center"><strong>Working on something with Java?</strong><br>
-<a href="mailto:neerajkumarroy805@gmail.com">neerajkumarroy805@gmail.com</a> &nbsp; · &nbsp; <a href="https://neerajsde.com/">neerajsde.com</a></p>
+
+## 04 &nbsp; Coding profiles
+
+<a href="https://leetcode.com/NeerajKumar805/"><img src="https://img.shields.io/badge/LeetCode-142238?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116" alt="LeetCode"></a>
+<a href="https://www.hackerrank.com/neerajkumarroy"><img src="https://img.shields.io/badge/HackerRank-142238?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=35DF83" alt="HackerRank"></a>
+<a href="https://www.codechef.com/users/neerajkumar805"><img src="https://img.shields.io/badge/CodeChef-142238?style=for-the-badge&amp;logo=codechef&amp;logoColor=EDB993" alt="CodeChef"></a>
+<a href="https://codeforces.com/profile/neerajkumar805"><img src="https://img.shields.io/badge/Codeforces-142238?style=for-the-badge&amp;logo=codeforces&amp;logoColor=79ACFF" alt="Codeforces"></a>
+<a href="https://www.hackerearth.com/@neeraj1425"><img src="https://img.shields.io/badge/HackerEarth-142238?style=for-the-badge&amp;logo=hackerearth&amp;logoColor=B5A5FF" alt="HackerEarth"></a>
+<a href="https://auth.geeksforgeeks.org/user/neerajkumarroy805"><img src="https://img.shields.io/badge/GeeksforGeeks-142238?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=60DF9A" alt="GeeksforGeeks"></a>
+<a href="https://stackoverflow.com/users/16755896"><img src="https://img.shields.io/badge/Stack%20Overflow-142238?style=for-the-badge&amp;logo=stackoverflow&amp;logoColor=FFA467" alt="Stack Overflow"></a>
+<a href="https://codesandbox.com/neerajkumar805"><img src="https://img.shields.io/badge/CodeSandbox-142238?style=for-the-badge&amp;logo=codesandbox&amp;logoColor=FFFFFF" alt="CodeSandbox"></a>
+<a href="https://kaggle.com/neerajkumarroy"><img src="https://img.shields.io/badge/Kaggle-142238?style=for-the-badge&amp;logo=kaggle&amp;logoColor=50CCFF" alt="Kaggle"></a>
+
+<details>
+<summary><strong>GitHub activity, languages and streak</strong></summary>
+
+<p align="center">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NeerajKumar805&amp;theme=tokyonight" alt="GitHub statistics">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NeerajKumar805&amp;theme=tokyonight" alt="Languages by repository"><br>
+<img width="78%" src="https://streak-stats.demolab.com/?user=NeerajKumar805&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak">
+</p>
+
+</details>
+
+## 05 &nbsp; Connect with me
+
+<a href="https://www.linkedin.com/in/neerajkumar805/"><img src="https://img.shields.io/badge/LinkedIn-142238?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://twitter.com/neerajk55929307"><img src="https://img.shields.io/badge/X-142238?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" alt="X"></a>
+<a href="https://instagram.com/neeraj_roy____/"><img src="https://img.shields.io/badge/Instagram-142238?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF88B5" alt="Instagram"></a>
+<a href="https://www.youtube.com/channel/ucyrs31_graj9vd8nvwbrs9g"><img src="https://img.shields.io/badge/YouTube-142238?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF6363" alt="YouTube"></a>
+<a href="https://fb.com/neerajkumar.raj.338658"><img src="https://img.shields.io/badge/Facebook-142238?style=for-the-badge&amp;logo=facebook&amp;logoColor=80ACFF" alt="Facebook"></a>
+<a href="https://dribbble.com/neerajkumar805"><img src="https://img.shields.io/badge/Dribbble-142238?style=for-the-badge&amp;logo=dribbble&amp;logoColor=FF87B9" alt="Dribbble"></a>
+<a href="https://discord.gg/neerajkumar805"><img src="https://img.shields.io/badge/Discord-142238?style=for-the-badge&amp;logo=discord&amp;logoColor=A8A4FF" alt="Discord"></a>
+
+<p align="center"><a href="mailto:neerajkumarroy805@gmail.com">neerajkumarroy805@gmail.com</a> &nbsp; · &nbsp; <a href="https://neerajsde.com/">neerajsde.com</a></p>

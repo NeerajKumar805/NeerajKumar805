@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="155" viewBox="0 0 1080 155">
+<title>Commit, build, test, package and deploy</title>
+<defs>
+<radialGradient id="bg" cx=".81" cy=".4" r=".78"><stop stop-color="#172b49"/><stop offset=".61" stop-color="#0b1528"/><stop offset="1" stop-color="#080f1c"/></radialGradient>
+<linearGradient id="g" x2=".95" y2=".3"><stop stop-color="#4bf8d2"/><stop offset=".52" stop-color="#75aaff"/><stop offset="1" stop-color="#b39aff"/></linearGradient>
+<pattern id="p" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b8c5ff" opacity=".15"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-180}}
+@keyframes pulse{50%{opacity:.28}}
+@keyframes lift{50%{transform:translateY(-7px)}}
+@keyframes grow{0%{transform:scaleX(.03)}100%{transform:scaleX(1)}}
+.spin{animation:spin 35s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.flow{animation:flow 3s linear infinite}.lift{animation:lift 5s ease-in-out infinite}.grow{animation:grow 1.4s ease-out both}
+
+}
+</style>
+<rect x="1" y="1" width="1078" height="153" rx="21" fill="url(#bg)" stroke="#233451" stroke-width="2"/>
+<path d="M146 59h140" stroke="#335275" stroke-width="2"/><path d="M146 59h140" stroke="#4bf8d2" stroke-width="3" stroke-dasharray="28 152" class="flow" style="animation-delay:0.0s"/><g transform="translate(108 59)"><circle r="35" fill="#122539" stroke="#75aaff" class="pulse" style="animation-delay:0.0s"/><path d="M-12 -12V12M-12 6Q12 6 12-12M-16-16h8v8h-8ZM8-16h8v8H8Z" stroke="#4bf8d2" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><text x="69.0" y="130" style="font:700 21px monospace;fill:#f4f8ff">Commit</text><path d="M362 59h140" stroke="#335275" stroke-width="2"/><path d="M362 59h140" stroke="#4bf8d2" stroke-width="3" stroke-dasharray="28 152" class="flow" style="animation-delay:-2.33s"/><g transform="translate(324 59)"><circle r="35" fill="#122539" stroke="#75aaff" class="pulse" style="animation-delay:-0.6s"/><path d="M0-18 17-9V9L0 18 -17 9V-9ZM0 18V0L17-9M0 0-17-9" stroke="#4bf8d2" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><text x="291.5" y="130" style="font:700 21px monospace;fill:#f4f8ff">Build</text><path d="M578 59h140" stroke="#335275" stroke-width="2"/><path d="M578 59h140" stroke="#4bf8d2" stroke-width="3" stroke-dasharray="28 152" class="flow" style="animation-delay:-4.66s"/><g transform="translate(540 59)"><circle r="35" fill="#122539" stroke="#75aaff" class="pulse" style="animation-delay:-1.2s"/><path d="M-18 0l12 12 23-25" stroke="#4bf8d2" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><text x="514.0" y="130" style="font:700 21px monospace;fill:#f4f8ff">Test</text><path d="M794 59h140" stroke="#335275" stroke-width="2"/><path d="M794 59h140" stroke="#4bf8d2" stroke-width="3" stroke-dasharray="28 152" class="flow" style="animation-delay:-6.99s"/><g transform="translate(756 59)"><circle r="35" fill="#122539" stroke="#75aaff" class="pulse" style="animation-delay:-1.7999999999999998s"/><path d="M-17-12H17V15H-17ZM-17-3H17M-5 4H5" stroke="#4bf8d2" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><text x="710.5" y="130" style="font:700 21px monospace;fill:#f4f8ff">Package</text><g transform="translate(972 59)"><circle r="35" fill="#122539" stroke="#75aaff" class="pulse" style="animation-delay:-2.4s"/><path d="M-15 5v10h30V5M0 9v-27M-11-7 0-18 11-7" stroke="#4bf8d2" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g><text x="933.0" y="130" style="font:700 21px monospace;fill:#f4f8ff">Deploy</text></svg>
