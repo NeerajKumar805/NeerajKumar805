@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="254" viewBox="0 0 420 254">
+<title>Illustration of the Hibernate N+1 problem. Loading a page of 20 orders and lazily fetching each customer can trigger 21 queries. A join fetch can do it in one.</title>
+<style>
+text{font:16px 'DejaVu Sans Mono',monospace;fill:#eceafb}
+.m{fill:#b0a8d4}.a{fill:#73f2cd}.p{fill:#ffad87}.v{fill:#caa7ff}
+@media(prefers-reduced-motion:no-preference){
+#cursor{animation:blink 1.2s steps(2) infinite}
+#bars{animation:reveal 6s infinite}
+#fix{animation:fix 6s infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes reveal{0%,8%{width:0}42%,100%{width:363px}}
+@keyframes fix{0%,43%{opacity:0}55%,95%{opacity:1}100%{opacity:0}}}
+</style>
+<rect width="420" height="254" rx="14" fill="#19182e"/>
+<circle cx="23" cy="22" r="5" fill="#ff948a"/><circle cx="40" cy="22" r="5" fill="#ffcc87"/><circle cx="57" cy="22" r="5" fill="#73f2cd"/>
+<text x="100" y="27" class="m" style="font-size:13px">hibernate / N+1 example</text>
+<path d="M0 44H420" stroke="#393654"/>
+<text x="22" y="76"><tspan class="a">$</tspan> load 20 orders + customers</text>
+<text x="22" y="108" class="p">lazy loading        21 queries</text>
+<defs><clipPath id="c"><rect id="bars" x="22" y="121" width="363" height="14"/></clipPath></defs>
+<path d="M22 128h357" stroke="#ffad87" stroke-width="12" stroke-dasharray="13 4" clip-path="url(#c)"/>
+<g id="fix">
+<text x="22" y="171" class="a">join fetch           1 query</text>
+<path d="M22 191h13" stroke="#73f2cd" stroke-width="12"/>
+</g>
+<text x="22" y="230" class="v">$ <tspan id="cursor">▌</tspan></text>
+</svg>
