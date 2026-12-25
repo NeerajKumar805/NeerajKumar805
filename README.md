@@ -1,10 +1,21 @@
 <a href="https://neerajsde.com/"><img src="./neeraj.svg" width="100%" alt="Neeraj Kumar | Java Backend Developer | Kolkata, India"></a>
 
 <p align="center">
-<a href="https://neerajsde.com/"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp;
-<a href="https://www.linkedin.com/in/neerajkumar805/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
-<a href="mailto:neerajkumarroy805@gmail.com"><strong>Email me</strong></a> &nbsp; / &nbsp;
-<a href="https://leetcode.com/NeerajKumar805/"><strong>LeetCode</strong></a>
+  <a href="https://neerajsde.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=4BF8D2" height="36" alt="Portfolio"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/neerajkumar805/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:neerajkumarroy805@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/NeerajKumar805/">
+    <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" height="36" alt="LeetCode"/>
+  </a>
 </p>
 
 I’m Neeraj, a software developer in Kolkata. I’ve spent about three years building **Java applications** for healthcare, university exams and HR teams.
